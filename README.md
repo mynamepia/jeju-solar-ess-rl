@@ -26,6 +26,7 @@
 
 ## 4.  빠르게 확인하기 (학습 없이, 약 1분)
 저장소에 전처리된 데이터와 학습된 모델이 들어 있어서, 내려받자마자 결과를 재현할 수 있습니다.
+학습된 모델: [DQN (best_model.pt)](results/dqn/dqn_deg20_lr0.0005_g0.99_seed0/best_model.pt), [PPO (best_model.zip)](results/ppo/ppo_deg20_lr0.0003_g0.99_ent0.01_warm400k_seed0/best_model.zip), [전체 모델 폴더](results/)
 ```
 # 환경이 제대로 동작하는지 검사 ([ok] 세 줄이 나오면 정상)
 python test_env.py
