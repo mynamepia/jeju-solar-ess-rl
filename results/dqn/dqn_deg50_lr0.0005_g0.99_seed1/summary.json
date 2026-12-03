@@ -1,0 +1,18 @@
+{
+  "csv": "data/jeju_hourly.csv",
+  "seed": 1,
+  "timesteps": 200000,
+  "deg": 50.0,
+  "lr": 0.0005,
+  "gamma": 0.99,
+  "double": false,
+  "eval_every": 10000,
+  "out_dir": "results/dqn",
+  "algo": "dqn",
+  "run": "dqn_deg50_lr0.0005_g0.99_seed1",
+  "best_val_pct": 0.6945789624387837,
+  "test_pct": 2.4384400391338086,
+  "test_extra_won": 45223736.44755817,
+  "test_base_won": 1854617530.9532201,
+  "train_sec": 138
+}

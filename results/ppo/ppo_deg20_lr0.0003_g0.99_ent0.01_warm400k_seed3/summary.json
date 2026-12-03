@@ -1,0 +1,21 @@
+{
+  "csv": "data/jeju_hourly.csv",
+  "seed": 3,
+  "warmup_steps": 400000,
+  "timesteps": 400000,
+  "deg": 20.0,
+  "lr": 0.0003,
+  "gamma": 0.99,
+  "ent": 0.01,
+  "n_steps": 2400,
+  "batch": 240,
+  "eval_every": 10000,
+  "out_dir": "results/ppo",
+  "algo": "ppo",
+  "run": "ppo_deg20_lr0.0003_g0.99_ent0.01_warm400k_seed3",
+  "best_val_pct": 1.4731725306314625,
+  "test_pct": 3.0917971033787373,
+  "test_extra_won": 57341011.10076591,
+  "test_base_won": 1854617530.9532201,
+  "train_sec": 731
+}
